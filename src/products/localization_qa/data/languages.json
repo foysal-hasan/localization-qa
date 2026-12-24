@@ -1,0 +1,24 @@
+{
+ "about": "required/optional plural categories follow the Unicode CLDR cardinal rules, entered by hand (optional = used only for decimals or very large numbers). gettext is the usual nplurals for the language. expansion is an illustrative rule of thumb for how long a translation may be relative to the source; tune it for your interface.",
+ "plurals": {
+  "en":{"required":["one","other"],"gettext":2},"de":{"required":["one","other"],"gettext":2},
+  "nl":{"required":["one","other"],"gettext":2},"sv":{"required":["one","other"],"gettext":2},
+  "da":{"required":["one","other"],"gettext":2},"nb":{"required":["one","other"],"gettext":2},
+  "fi":{"required":["one","other"],"gettext":2},"el":{"required":["one","other"],"gettext":2},
+  "hu":{"required":["one","other"],"gettext":2},"tr":{"required":["one","other"],"gettext":2},
+  "bn":{"required":["one","other"],"gettext":2},"hi":{"required":["one","other"],"gettext":2},
+  "es":{"required":["one","other"],"optional":["many"],"gettext":2},"fr":{"required":["one","other"],"optional":["many"],"gettext":2},
+  "it":{"required":["one","other"],"optional":["many"],"gettext":2},"pt":{"required":["one","other"],"optional":["many"],"gettext":2},
+  "ja":{"required":["other"],"gettext":1},"ko":{"required":["other"],"gettext":1},"zh":{"required":["other"],"gettext":1},
+  "vi":{"required":["other"],"gettext":1},"th":{"required":["other"],"gettext":1},"id":{"required":["other"],"gettext":1},
+  "ru":{"required":["one","few","many"],"optional":["other"],"gettext":3},"uk":{"required":["one","few","many"],"optional":["other"],"gettext":3},
+  "pl":{"required":["one","few","many"],"optional":["other"],"gettext":3},
+  "cs":{"required":["one","few","other"],"optional":["many"],"gettext":3},"sk":{"required":["one","few","other"],"optional":["many"],"gettext":3},
+  "ro":{"required":["one","few","other"],"gettext":3},"hr":{"required":["one","few","other"],"gettext":3},
+  "sl":{"required":["one","two","few","other"],"gettext":4},
+  "he":{"required":["one","two","other"],"gettext":null},
+  "ar":{"required":["zero","one","two","few","many","other"],"gettext":6}
+ },
+ "expansion": [[10,3.0],[20,2.2],[30,1.9],[50,1.7],[70,1.55],[100000,1.4]],
+ "compact_scripts": ["ja","zh","ko"]
+}

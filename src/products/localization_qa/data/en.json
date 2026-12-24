@@ -1,0 +1,13 @@
+{
+  "home": {
+    "greeting": "Hello {{name}}, welcome back!",
+    "intro": "Track every parcel in one place and get a message when it moves.",
+    "refund": "Refunds take up to 14 days."
+  },
+  "button": { "save": "Save", "track": "Track parcel" },
+  "parcels_one": "{{count}} parcel",
+  "parcels_other": "{{count}} parcels",
+  "alerts": "{count, plural, one {# new alert} other {# new alerts}}",
+  "terms": "Read our <link>terms</link> first.",
+  "brand": "Parcelo dashboard"
+}

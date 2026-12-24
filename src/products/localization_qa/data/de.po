@@ -1,0 +1,20 @@
+# Synthetic sample for an invented product.
+msgid ""
+msgstr ""
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Sent %d files to %s"
+msgstr "An %s wurden %d Dateien gesendet"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "Eine Datei"
+
+#, fuzzy
+msgctxt "menu"
+msgid "Open"
+msgstr "Offen"
+
+msgid "Delete account?"
+msgstr ""
