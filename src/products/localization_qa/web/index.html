@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Localization QA</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="localization.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Localization QA</strong>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main class="desk">
+  <aside aria-label="Checks">
+    <button id="new" type="button" class="main">New check</button>
+    <ul id="checks" class="picks"></ul>
+    <button id="older" type="button" class="link" hidden>Show older</button>
+  </aside>
+  <section id="start" class="sheet" hidden>
+    <h1>Check a translation before it ships</h1>
+    <p>Finds renamed placeholders, missing plural forms, broken tags, forbidden terms and labels that are too long, in languages you cannot read.</p>
+    <form id="add" class="stack">
+      <label class="file">Translated file (.json or .po) <input name="target" type="file" accept=".json,.po,.pot" required></label>
+      <label class="file" id="source-row">Original file (.json) <input name="source" type="file" accept=".json"></label>
+      <label>Target language <input name="lang" required maxlength="30" placeholder="de, ru or pt-BR" autocomplete="off" spellcheck="false" pattern="[A-Za-z]{2,3}([\-_][A-Za-z0-9]{2,8})*"></label>
+      <details><summary>Glossary and length limits</summary>
+        <label class="file">Glossary (.csv) <input name="glossary" type="file" accept=".csv"></label>
+        <small>Columns: source, target and, if you like, forbidden. Separate forbidden words with ;</small>
+        <label class="file">Length limits (.json) <input name="limits" type="file" accept=".json"></label>
+        <small>Each key with its maximum number of characters, such as {"button.save": 12}</small>
+      </details>
+      <label class="tick"><input name="ai" type="checkbox"> Also let the AI review the meaning. This sends the strings to Anthropic.</label>
+      <div class="row"><button class="main">Check file</button><button id="example" type="button">Check an example</button></div>
+    </form>
+  </section>
+  <section id="check" class="sheet" tabindex="-1" aria-label="Check" hidden>
+    <h1 id="title"></h1>
+    <small id="added"></small>
+    <div id="state"></div>
+    <div id="results">
+      <div id="filters" class="filters" role="group" aria-label="Show findings"></div>
+      <label class="search">Find by key or text <input id="search" type="search" maxlength="200"></label>
+      <ol id="findings" class="findings"></ol>
+      <button id="more" type="button" hidden>Show more</button>
+    </div>
+    <div class="row"><button id="delete" type="button">Delete check</button></div>
+  </section>
+</main>
+</body>
+</html>
